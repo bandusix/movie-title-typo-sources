@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-28
+
+- **imdb-title-akas** updated: https://datasets.imdbws.com/title.akas.tsv.gz (501.0 MB)
+- **imdb-title-basics** updated: https://datasets.imdbws.com/title.basics.tsv.gz (220.4 MB)
+- **tmdb-movie-ids** updated: https://files.tmdb.org/p/exports/movie_ids_11_28_2026.json.gz (27.0 MB)
+- **tmdb-tv-series-ids** updated: https://files.tmdb.org/p/exports/tv_series_ids_11_28_2026.json.gz (5.0 MB)
+- **norvig-spell-errors** updated: https://norvig.com/ngrams/spell-errors.txt (440.9 KB)
+
 ## 2026-11-27
 
 - **imdb-title-akas** updated: https://datasets.imdbws.com/title.akas.tsv.gz (500.9 MB)
