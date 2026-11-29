@@ -21,18 +21,18 @@
     "size": 188211625
   },
   "imdb-title-akas": {
-    "changed_at": "2026-11-28",
-    "etag": "\"b79520c7d9769e6ea11e12734b156e88-63\"",
-    "last_modified": "Sat, 28 Nov 2026 12:41:47 GMT",
+    "changed_at": "2026-11-29",
+    "etag": "\"c1d6b09f0e17b002a507cc42a6c45f94-63\"",
+    "last_modified": "Sun, 29 Nov 2026 00:48:59 GMT",
     "resolved_url": "https://datasets.imdbws.com/title.akas.tsv.gz",
-    "size": 525291416
+    "size": 525321203
   },
   "imdb-title-basics": {
-    "changed_at": "2026-11-28",
-    "etag": "\"d983e3c3a6a5ea8d1199a8a6242fe7ad-28\"",
-    "last_modified": "Sat, 28 Nov 2026 00:40:16 GMT",
+    "changed_at": "2026-11-29",
+    "etag": "\"a23f1bb26bf80f5baa00de3b1ca2e2f7-28\"",
+    "last_modified": "Sat, 28 Nov 2026 12:41:09 GMT",
     "resolved_url": "https://datasets.imdbws.com/title.basics.tsv.gz",
-    "size": 231157821
+    "size": 231179851
   },
   "mitton-aspell": {
     "changed_at": "2026-09-17",
@@ -70,18 +70,18 @@
     "size": 451530
   },
   "tmdb-movie-ids": {
-    "changed_at": "2026-11-28",
-    "etag": "\"c35d6e812c0616d1f921c05e881b914e\"",
-    "last_modified": "Sat, 28 Nov 2026 07:17:18 GMT",
-    "resolved_url": "https://files.tmdb.org/p/exports/movie_ids_11_28_2026.json.gz",
-    "size": 28271211
+    "changed_at": "2026-11-29",
+    "etag": "\"56f741293fc4dae98897ed159d0b3c0a\"",
+    "last_modified": "Sun, 29 Nov 2026 07:17:15 GMT",
+    "resolved_url": "https://files.tmdb.org/p/exports/movie_ids_11_29_2026.json.gz",
+    "size": 28263444
   },
   "tmdb-tv-series-ids": {
-    "changed_at": "2026-11-28",
-    "etag": "\"cb5fe4299c9c50ad665eea8f561853cc\"",
-    "last_modified": "Sat, 28 Nov 2026 07:10:06 GMT",
-    "resolved_url": "https://files.tmdb.org/p/exports/tv_series_ids_11_28_2026.json.gz",
-    "size": 5191580
+    "changed_at": "2026-11-29",
+    "etag": "\"96bf989535cf57c8038f0db79386a8e8\"",
+    "last_modified": "Sun, 29 Nov 2026 07:10:07 GMT",
+    "resolved_url": "https://files.tmdb.org/p/exports/tv_series_ids_11_29_2026.json.gz",
+    "size": 5193396
   },
   "wikidata-entities": {
     "changed_at": "2026-11-25",
