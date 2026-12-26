@@ -21,18 +21,18 @@
     "size": 188724931
   },
   "imdb-title-akas": {
-    "changed_at": "2026-12-25",
-    "etag": "\"880468938e7fa3ebdf7e8292023e3a80-64\"",
-    "last_modified": "Thu, 24 Dec 2026 12:50:08 GMT",
+    "changed_at": "2026-12-26",
+    "etag": "\"09be280b44e205f3fd5760a53bb4fc3b-64\"",
+    "last_modified": "Fri, 25 Dec 2026 12:46:43 GMT",
     "resolved_url": "https://datasets.imdbws.com/title.akas.tsv.gz",
-    "size": 529249545
+    "size": 529331189
   },
   "imdb-title-basics": {
-    "changed_at": "2026-12-25",
-    "etag": "\"6c44188e1c67ad760b2425d78818c20b-28\"",
-    "last_modified": "Fri, 25 Dec 2026 00:47:04 GMT",
+    "changed_at": "2026-12-26",
+    "etag": "\"2f66922749164336e797355dac0b8efe-28\"",
+    "last_modified": "Sat, 26 Dec 2026 00:52:20 GMT",
     "resolved_url": "https://datasets.imdbws.com/title.basics.tsv.gz",
-    "size": 232743802
+    "size": 232864715
   },
   "mitton-aspell": {
     "changed_at": "2026-09-17",
@@ -63,25 +63,25 @@
     "size": 43848
   },
   "norvig-spell-errors": {
-    "changed_at": "2026-12-25",
-    "last_modified": null,
+    "changed_at": "2026-12-26",
+    "last_modified": "Mon, 22 Apr 2019 19:47:37 GMT",
     "resolved_url": "https://norvig.com/ngrams/spell-errors.txt",
-    "sha256": "ece2c8175df5a9e753c50b23c0310e4345720d375888ab0231a3c2b6ba7ce1b0",
-    "size": 12010
+    "sha256": "a4abe6ce6c24280f9a8d0485cbf78ddd2e58279ca01293692630a08ba4b13407",
+    "size": 451530
   },
   "tmdb-movie-ids": {
-    "changed_at": "2026-12-25",
-    "etag": "\"df0e690c2369cf87110bbaf2eb5b7f32\"",
-    "last_modified": "Fri, 25 Dec 2026 07:17:16 GMT",
-    "resolved_url": "https://files.tmdb.org/p/exports/movie_ids_12_25_2026.json.gz",
-    "size": 28901267
+    "changed_at": "2026-12-26",
+    "etag": "\"1e5d067679c38420ee9c5464303f5940\"",
+    "last_modified": "Sat, 26 Dec 2026 07:17:16 GMT",
+    "resolved_url": "https://files.tmdb.org/p/exports/movie_ids_12_26_2026.json.gz",
+    "size": 28921814
   },
   "tmdb-tv-series-ids": {
-    "changed_at": "2026-12-25",
-    "etag": "\"2fdff7a9bbebcda244c7aa1a5574096d\"",
-    "last_modified": "Fri, 25 Dec 2026 07:10:07 GMT",
-    "resolved_url": "https://files.tmdb.org/p/exports/tv_series_ids_12_25_2026.json.gz",
-    "size": 5264438
+    "changed_at": "2026-12-26",
+    "etag": "\"00a5313d218f8f6bb4f54f6eb0099753\"",
+    "last_modified": "Sat, 26 Dec 2026 07:10:07 GMT",
+    "resolved_url": "https://files.tmdb.org/p/exports/tv_series_ids_12_26_2026.json.gz",
+    "size": 5264687
   },
   "wikidata-entities": {
     "changed_at": "2026-12-24",
