@@ -1,5 +1,12 @@
 # Changelog
 
+## 2027-01-01
+
+- **imdb-title-akas** updated: https://datasets.imdbws.com/title.akas.tsv.gz (505.6 MB)
+- **imdb-title-basics** updated: https://datasets.imdbws.com/title.basics.tsv.gz (222.4 MB)
+- **tmdb-movie-ids** updated: https://files.tmdb.org/p/exports/movie_ids_01_01_2027.json.gz (27.6 MB)
+- **tmdb-tv-series-ids** updated: https://files.tmdb.org/p/exports/tv_series_ids_01_01_2027.json.gz (5.0 MB)
+
 ## 2026-12-31
 
 - **imdb-title-akas** updated: https://datasets.imdbws.com/title.akas.tsv.gz (505.4 MB)
